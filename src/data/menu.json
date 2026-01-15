@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Sushi",
+    "description": "Vinegared rice paired with raw or cooked seafood, vegetables, and seaweed. Sushi is known for its delicate flavors and artistic presentation, originating from Japan.",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836"
+  },
+  {
+    "name": "Paella",
+    "description": "A traditional Spanish rice dish cooked with saffron, seafood (shrimp, mussels), chicken, and vegetables. Originates from Valencia and is famous for its rich, savory taste.",
+    "image": "https://images.unsplash.com/photo-1502741338009-cac2772e18bc"
+  },
+  {
+    "name": "Tom Yum Goong",
+    "description": "A spicy and sour soup made with shrimp, lemongrass, kaffir lime leaves, galangal, and chili. This Thai dish is aromatic and packed with bold flavors.",
+    "image": "https://images.unsplash.com/photo-1519864600265-abb23847ef2c"
+  },
+  {
+    "name": "Jollof Rice",
+    "description": "A vibrant, one-pot rice dish cooked with tomatoes, onions, peppers, and spices, often served with chicken or fish. Popular in Nigeria, Ghana, and Senegal.",
+    "image": "https://images.unsplash.com/photo-1519864600265-abb23847ef2c"
+  },
+  {
+    "name": "Bibimbap",
+    "description": "A mixed rice bowl topped with sautéed vegetables, beef, a fried egg, and spicy gochujang sauce. Bibimbap is a staple of Korean cuisine, offering a balance of flavors and textures.",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836"
+  },
+  {
+    "name": "Ceviche",
+    "description": "Fresh raw fish cured in citrus juices, mixed with onions, cilantro, and chili peppers. This Peruvian dish is refreshing, tangy, and slightly spicy.",
+    "image": "https://images.unsplash.com/photo-1464306076886-debede18a9b2"
+  },
+  {
+    "name": "Moussaka",
+    "description": "A baked casserole of layered eggplant, minced lamb, tomatoes, and béchamel sauce. Moussaka is hearty and creamy, originating from Greece.",
+    "image": "https://images.unsplash.com/photo-1502741338009-cac2772e18bc"
+  },
+  {
+    "name": "Doro Wat",
+    "description": "A spicy chicken stew simmered with berbere spice, onions, garlic, and hard-boiled eggs. Served with injera (flatbread), Doro Wat is a signature Ethiopian dish.",
+    "image": "https://images.unsplash.com/photo-1464306076886-debede18a9b2"
+  },
+  {
+    "name": "Laksa",
+    "description": "A spicy noodle soup with coconut milk, shrimp, fish cakes, and bean sprouts. Laksa is known for its rich, creamy broth and Southeast Asian flavors.",
+    "image": "https://images.unsplash.com/photo-1519864600265-abb23847ef2c"
+  },
+  {
+    "name": "Feijoada",
+    "description": "A black bean stew with pork, beef, and sausages, slow-cooked and served with rice and orange slices. Feijoada is Brazil’s national dish, hearty and flavorful.",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836"
+  }
+]
